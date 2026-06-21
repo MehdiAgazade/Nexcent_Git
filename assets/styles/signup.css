@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #4CAF4F;
+    color: black;
+}
+
+main {
+    background-color: white;
+    height: 100%;
+    width: 30%;
+    margin-left: 35%;
+    margin-top: 2.5%;
+    border-radius: 8px;
+    padding-bottom: 2%;
+}
+
+.SignUp {
+    display: flex;
+    justify-content: center;
+}
+
+.SignUp p {
+    margin-top: 30px;
+    font-size: 32px;
+    font-family: Arial, sans-serif;
+    font-weight: bolder;
+    color: #4CAF4F;
+}
+
+.signup-input input {
+    width: 90%;
+    height: 40px;
+    margin-left: 5%;
+    margin-top: 8%;
+    border-radius: 4px;
+    border: 1px solid #4CAF4F;
+    font-size: 18px;
+}
+
+.signup-input-2 input {
+    width: 90%;
+    height: 40px;
+    margin-left: 5%;
+    margin-top: 5%;
+    border-radius: 4px;
+    border: 1px solid #4CAF4F;
+    font-size: 18px;
+}
+
+.signup-input-2 {
+    display: flex;
+    cursor: pointer;
+}
+
+.signup-input-3 input {
+    width: 90%;
+    height: 40px;
+    margin-left: 5%;
+    margin-top: 5%;
+    border-radius: 4px;
+    border: 1px solid #4CAF4F;
+    font-size: 18px;
+}
+
+.signup-input-3 {
+    display: flex;
+    cursor: pointer;
+}
+
+.signup-input-3 i {
+    margin-top: 7.4%;
+    font-size: 18px;
+    color: #4CAF4F;
+}
+
+.signup-btn button {
+    height: 50px;
+    width: 90%;
+    margin-left: 5%;
+    margin-top: 5%;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #4CAF4F;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.signup-btn button:hover {
+    scale: 1.03;
+    transition: 0.3s;
+}
+
+.have-account {
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.have-account span a {
+    text-decoration: none;
+    color: blue;
+}
+
+.or {
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+    font-family: Arial, sans-serif;
+    margin-top: 5%;
+}
+
+.facebook-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+
+.facebook-btn button {
+    height: 50px;
+    width: 90%;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    border: none;
+}
+
+.facebook-btn button:hover {
+    scale: 1.03;
+    transition: 0.3s;
+}
+
+.google-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3%;
+}
+
+.google-btn button {
+    height: 50px;
+    width: 90%;
+    border-radius: 8px;
+    background-color: #4CAF4F;
+    color: white;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    border: none;
+}
+
+.google-btn button:hover {
+    scale: 1.03;
+    transition: 0.3s;
+}
